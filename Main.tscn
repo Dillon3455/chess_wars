@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cwov2ax7cge7v"]
+
+[ext_resource type="Script" uid="uid://osg06dnjay28" path="res://scripts/main.gd" id="1_uu6xs"]
+[ext_resource type="Script" uid="uid://d1ih3ea81v71t" path="res://scripts/board.gd" id="2_r0du0"]
+[ext_resource type="Script" uid="uid://bf4w6cper2msg" path="res://scripts/camera.gd" id="3_r0du0"]
+[ext_resource type="Script" uid="uid://ckff3rehl2ceh" path="res://scripts/hud.gd" id="4_cm0pq"]
+
+[node name="Main" type="Node2D" unique_id=1757819326]
+script = ExtResource("1_uu6xs")
+
+[node name="Board" type="Node2D" parent="." unique_id=891112520]
+script = ExtResource("2_r0du0")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=796496622]
+position = Vector2(512, 512)
+limit_left = -100000
+limit_top = -100000
+limit_right = 100000
+limit_bottom = 100000
+script = ExtResource("3_r0du0")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1766378511]
+script = ExtResource("4_cm0pq")
